@@ -6,6 +6,8 @@ Unexplored Telangana is an open-source platform documenting every district of Te
 
 ---
 
+**Adding a place?** Read the [source walkthrough and location guide](docs/SOURCE_WALKTHROUGH.md). The running app reads locations from TypeScript. The MDX examples below describe a separate content workflow.
+
 ## Quick Start
 
 ```bash
